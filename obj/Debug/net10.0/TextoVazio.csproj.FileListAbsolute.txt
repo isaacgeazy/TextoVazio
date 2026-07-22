@@ -1,0 +1,14 @@
+C:\Users\Isaac\Estudos\TextoVazio\bin\Debug\net10.0\TextoVazio.exe
+C:\Users\Isaac\Estudos\TextoVazio\bin\Debug\net10.0\TextoVazio.deps.json
+C:\Users\Isaac\Estudos\TextoVazio\bin\Debug\net10.0\TextoVazio.runtimeconfig.json
+C:\Users\Isaac\Estudos\TextoVazio\bin\Debug\net10.0\TextoVazio.dll
+C:\Users\Isaac\Estudos\TextoVazio\bin\Debug\net10.0\TextoVazio.pdb
+C:\Users\Isaac\Estudos\TextoVazio\obj\Debug\net10.0\TextoVazio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Isaac\Estudos\TextoVazio\obj\Debug\net10.0\TextoVazio.AssemblyInfoInputs.cache
+C:\Users\Isaac\Estudos\TextoVazio\obj\Debug\net10.0\TextoVazio.AssemblyInfo.cs
+C:\Users\Isaac\Estudos\TextoVazio\obj\Debug\net10.0\TextoVazio.csproj.CoreCompileInputs.cache
+C:\Users\Isaac\Estudos\TextoVazio\obj\Debug\net10.0\TextoVazio.dll
+C:\Users\Isaac\Estudos\TextoVazio\obj\Debug\net10.0\refint\TextoVazio.dll
+C:\Users\Isaac\Estudos\TextoVazio\obj\Debug\net10.0\TextoVazio.pdb
+C:\Users\Isaac\Estudos\TextoVazio\obj\Debug\net10.0\TextoVazio.genruntimeconfig.cache
+C:\Users\Isaac\Estudos\TextoVazio\obj\Debug\net10.0\ref\TextoVazio.dll
